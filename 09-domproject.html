@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOM Project</title>
+</head>
+
+<body>
+
+  <p>
+    YouTube Subscribe Button
+  </p>
+  <button onclick="subscribeButton()" class="js-subscribe-button">Subscribe</button>
+
+  <p>
+    To play Rock-paper-Scissor
+    <a href="09-rock-paper-scissors.html" target="_blank"> click here</a>.
+  </p>
+
+  <p>Amazon Shipping Calculator</p>
+  <p>orders under $40 = +10 shipping</p>
+  <p>Orders over $40 = free shipping</p>
+
+  <input class="js-cost-input" placeholder="Cost of order" onkeydown="handleCostkeydown(event)">
+
+
+  <button onclick="calculateTotal()">Calculate</button>
+
+  <p class="js-total-cost">
+
+  </p>
+
+  <script src="09js.js"></script>
+</body>
+
+</html>
